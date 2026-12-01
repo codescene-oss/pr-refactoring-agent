@@ -22,7 +22,7 @@ jobs:
       issues: write
     steps:
       - name: Run refactoring agent
-        uses: codescene-oss/pr-refactoring-agent@v1.1.11
+        uses: codescene-oss/pr-refactoring-agent@v1.1.19
         with:
           pr_number: ${{ inputs.pr_number || github.event.issue.number }}
           command: ${{ inputs.command || github.event.comment.body }}

@@ -67,7 +67,7 @@ jobs:
       pull-requests: write
       issues: write
     steps:
-      - uses: codescene-oss/pr-refactoring-agent@v1.1.19
+      - uses: codescene-oss/pr-refactoring-agent@v1.2.0
         with:
           pr_number: ${{ inputs.pr_number || github.event.issue.number }}
           command: ${{ inputs.command || github.event.comment.body }}
@@ -191,7 +191,7 @@ jobs:
       pull-requests: write
       issues: write
     steps:
-      - uses: codescene-oss/pr-refactoring-agent@v1.1.19
+      - uses: codescene-oss/pr-refactoring-agent@v1.2.0
         with:
           pr_number: ${{ inputs.pr_number || github.event.issue.number }}
           command: ${{ inputs.command || github.event.comment.body }}
@@ -254,7 +254,7 @@ jobs:
       pull-requests: write
       issues: write
     steps:
-      - uses: codescene-oss/pr-refactoring-agent@v1.1.19
+      - uses: codescene-oss/pr-refactoring-agent@v1.2.0
         with:
           pr_number: ${{ inputs.pr_number || github.event.issue.number }}
           command: ${{ inputs.command || github.event.comment.body }}
